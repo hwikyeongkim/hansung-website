@@ -9,7 +9,6 @@ import CTASection from '@/components/sections/CTASection';
 export default function CertificationsPage() {
   const t = useTranslations('certifications');
 
-  // ISO/TS 16949·IATF 16949 항목은 과거 천진·청도 공장 인증으로 표기한다(현재 유효 인증 아님).
   // 현행 인증(ISO 9001·14001, UL E200054)은 베트남 HANSUNG VINA 기준이며 인증서 원본을 링크한다.
   const CERT_DIR = '/files/certificates';
   const certificationSections: {
@@ -26,28 +25,7 @@ export default function CertificationsPage() {
         { label: t('hqCert2') },
         { label: t('hqCert3') },
         { label: t('hqCert4') },
-        { label: t('hqCert5') },
         { label: t('hqCert6') },
-      ],
-    },
-    {
-      key: 'tianjin',
-      title: t('tianjinTitle'),
-      certs: [
-        { label: t('tianjinCert1') },
-        { label: t('tianjinCert2') },
-        { label: t('tianjinCert3') },
-        { label: t('tianjinCert4') },
-      ],
-    },
-    {
-      key: 'qingdao',
-      title: t('qingdaoTitle'),
-      certs: [
-        { label: t('qingdaoCert1') },
-        { label: t('qingdaoCert2') },
-        { label: t('qingdaoCert3') },
-        { label: t('qingdaoCert4') },
       ],
     },
     {

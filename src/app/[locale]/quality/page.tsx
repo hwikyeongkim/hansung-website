@@ -12,8 +12,6 @@ export default function QualityPage() {
   const certifications = [
     { name: 'ISO 9001', desc: t('certIso9001'), year: t('certHeld') },
     { name: 'ISO 14001', desc: t('certIso14001'), year: t('certHeld') },
-    // IATF 16949는 과거 천진·청도 공장 인증 — 현재 보유로 표기하지 않는다
-    { name: 'IATF 16949', desc: t('certIatf16949'), year: t('certPast') },
     { name: 'UL', desc: t('certUl'), year: t('certHeld') },
   ];
 

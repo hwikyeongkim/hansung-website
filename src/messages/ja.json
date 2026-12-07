@@ -95,10 +95,8 @@
     ],
     "certIso9001": "品質マネジメントシステム",
     "certIso14001": "環境マネジメントシステム",
-    "certIatf16949": "自動車品質マネジメントシステム",
     "certUl": "安全認証",
-    "certHeld": "認証取得",
-    "certPast": "過去の認証（旧天津・青島工場）"
+    "certHeld": "認証取得"
   },
   "contact": {
     "title": "お問い合わせ",
@@ -150,9 +148,8 @@
   },
   "overview": {
     "title": "会社概要",
-    "subtitle": "グローバルネットワークで世界市場をリードしています",
+    "subtitle": "韓国本社とベトナム自社工場",
     "headquarters": "韓成電子本社",
-    "globalNetwork": "グローバルネットワーク",
     "companyName": "会社名",
     "established": "設立日",
     "capital": "資本金",
@@ -167,38 +164,6 @@
         "address": "経基道華城市東灘ハナ1通り28-15(能動)",
         "tel": "031-8015-3930",
         "fax": "031-8015-3928"
-      },
-      "tianjin": {
-        "name": "天津韓成電子有限公司",
-        "nameShort": "天津韓成電子",
-        "established": "1996年12月",
-        "address": "No.14 Siwei Road, Development Zone Dongli Tianjin, China",
-        "tel": "86-22-5820-6684",
-        "fax": "86-22-5820-6680"
-      },
-      "qingdao": {
-        "name": "青島新韓成電子有限公司",
-        "nameShort": "青島韓成電子",
-        "established": "2000年03月",
-        "address": "Huaxian road, Danshan Industrial Park, Chengyang District, Qingdao City Shandong Province, China",
-        "tel": "86-532-8787-5242",
-        "fax": "86-532-8787-5224"
-      },
-      "slovakia": {
-        "name": "スロバキア韓成電子",
-        "nameShort": "スロバキア韓成電子",
-        "established": "2004年04月",
-        "address": "Bezrucova, 16, 94066, Nove Zamky, Slovakia",
-        "tel": "421-35-640-6165",
-        "fax": "421-35-640-6167"
-      },
-      "mexico": {
-        "name": "メキシコ韓成電子",
-        "nameShort": "メキシコ韓成電子",
-        "established": "2007年03月",
-        "address": "Calzada Paraiso Azteca No 11851-B Parque Industrial El Florido II C.P. 22244, Tijuana B.C.",
-        "tel": "52-664-978-6143",
-        "fax": "52-664-978-6141"
       },
       "vietnam": {
         "name": "ベトナム韓成電子",
@@ -215,8 +180,6 @@
     "addressValue": "経基道華城市東灘ハナ1通り28-15(能動)",
     "phoneValue": "031-8015-3930",
     "faxValue": "031-8015-3928",
-    "networkTitle": "グローバルネットワーク",
-    "networkSubtitle": "韓国本社を中心に、中国、ヨーロッパ、北米、東南アジアにグローバル生産拠点を運営しています。",
     "hqTitle": "韓成電子本社"
   },
   "history": {
@@ -229,24 +192,17 @@
       "2015_03": "ベトナム韓成電子設立",
       "2014_01": "サムスン電子生活家電(社)FFC供給",
       "2012_12": "千万ドル輸出塔賞受賞",
-      "2012_10": "中国天津韓成電子工場移転",
       "2010_12": "ISO 9001、14001取得(韓成本社)",
       "2010_11": "韓成電子本社移転(華城市能動)",
       "2009_06": "サムスン電子VD(社)FFC供給",
-      "2008_12": "UL認証取得(FFC-中国青島韓成)",
       "2008_10": "韓成電子(株)企業付属研究所設立",
       "2008_05": "韓成電子(株)法人変更設立",
       "2007_12": "五百万ドル輸出塔賞受賞",
       "2007_03": "サムスンSDI S-Partner認証取得",
       "2006_12": "サムスンデジタルイメージングS-Partner認証取得",
-      "2005_05": "ISO 9001、14001取得(中国青島韓成)",
-      "2005_04": "ISO 9001、14001取得(中国天津韓成)",
       "2005_03": "サムスン電子ECO-Partner認証取得",
-      "2004_04": "スロバキア韓成電子設立",
-      "2000_03": "中国青島韓成電子設立",
-      "1997_07": "UL認証取得(HARNESS-中国天津工場)",
-      "1997_05": "ワイヤーハーネス天津サムスン電子供給",
-      "1996_12": "中国天津韓成電子設立",
+      "1997_07": "UL認証取得(ワイヤーハーネス)",
+      "1997_05": "サムスン電子へワイヤーハーネス供給開始",
       "1992_07": "国際電子設立"
     },
     "description": "韓成電子は1992年の設立以来、絶え間ない挑戦と革新によりケーブルハーネス専門製造企業に成長しました。"
@@ -299,24 +255,12 @@
     "title": "認証現況",
     "subtitle": "グローバル標準に適合する認証体系",
     "hqTitle": "韓成電子本社",
-    "tianjinTitle": "天津韓成電子",
-    "qingdaoTitle": "青島韓成電子",
     "vietnamTitle": "HANSUNG VINA ELECTRONICS（ベトナム工場・ホーチミン市 VSIP II-A）",
     "hqCerts": [
       "ISO 9001",
       "ISO 14001",
       "特許1件",
       "実用新案3件"
-    ],
-    "tianjinCerts": [
-      "ISO/TS 16949 / IATF 16949",
-      "ISO 14001",
-      "UL"
-    ],
-    "qingdaoCerts": [
-      "ISO/TS 16949 / IATF 16949",
-      "ISO 14001",
-      "UL"
     ],
     "vietnamCerts": [
       "ISO 9001",
@@ -327,21 +271,12 @@
     "hqCert2": "ISO 14001（2010年取得）",
     "hqCert3": "特許1件",
     "hqCert4": "実用新案3件",
-    "hqCert5": "IATF 16949（旧天津・青島工場、過去の認証）",
     "hqCert6": "UL（ワイヤーハーネス、UL File E200054・HANSUNG VINA）",
-    "tianjinCert1": "ISO/TS 16949 / IATF 16949（旧天津工場、過去の認証）",
-    "tianjinCert2": "ISO 14001",
-    "tianjinCert3": "UL",
-    "tianjinCert4": "ISO 9001",
-    "qingdaoCert1": "ISO/TS 16949 / IATF 16949（旧青島工場、過去の認証）",
-    "qingdaoCert2": "ISO 14001",
-    "qingdaoCert3": "UL",
-    "qingdaoCert4": "ISO 9001",
     "vietnamCert1": "ISO 9001:2015",
     "vietnamCert2": "ISO 14001:2015",
     "vietnamCert3": "UL認定部品（ワイヤーハーネス）",
-    "description": "韓成電子は本社および海外法人で国際標準認証を取得し、グローバルな品質競争力を確保しています。",
-    "summary": "ベトナム工場（HANSUNG VINA）はISO 9001:2015・ISO 14001:2015認証を取得し、ワイヤーハーネスはUL認定（米国・カナダ、UL File E200054）です。上記のISO/TS 16949・IATF 16949は旧天津・青島工場で取得した認証です。",
+    "description": "韓成電子は本社およびベトナム工場で国際標準認証を取得し、グローバルな品質競争力を確保しています。",
+    "summary": "ベトナム工場（HANSUNG VINA）はISO 9001:2015・ISO 14001:2015認証を取得し、ワイヤーハーネスはUL認定（米国・カナダ、UL File E200054）です。",
     "vietnamCert1Detail": "認証番号 752302・有効期限 2029-01-13",
     "vietnamCert2Detail": "認証番号 747569・有効期限 2029-01-15",
     "vietnamCert3Detail": "UL File E200054・ZPFW2（米国）/ ZPFW8（カナダ）",
@@ -360,13 +295,9 @@
     "qaHQ": "QA本部",
     "salesHQ": "営業本部",
     "researchCenter": "研究所",
-    "tianjin": "天津韓成電子",
-    "qingdao": "青島韓成電子",
-    "slovakia": "スロバキア韓成電子",
-    "mexico": "メキシコ韓成電子",
     "vietnam": "ベトナム韓成電子",
     "structureTitle": "組織構成",
-    "structureDesc": "韓成電子は代表取締役を中心に管理本部、QA本部、営業本部、研究所の4本部体制と、天津、青島、スロバキア、メキシコ、ベトナムの5海外工場を運営しています。"
+    "structureDesc": "韓成電子は代表取締役を中心に、管理本部・QA本部・営業本部・研究所の4本部体制と、ベトナム自社工場（HANSUNG VINA、ホーチミン市）を運営しています。効率的な組織運営により、グローバルな品質競争力を確保しています。"
   },
   "companyProfile": {
     "title": "会社案内",

@@ -135,7 +135,7 @@ export default function OrganizationPage() {
                   <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0.5 h-8 bg-gray-300 mt-6" />
 
                   <div className="mt-16 space-y-4">
-                    {[t('tianjin'), t('qingdao'), t('slovakia'), t('mexico'), t('vietnam')].map((factory, idx) => (
+                    {[t('vietnam')].map((factory, idx) => (
                       <motion.div
                         key={idx}
                         className="ml-4 p-4 bg-green-100 border border-green-300 rounded-lg text-sm font-semibold text-navy-900 text-center hover:shadow-md transition-shadow"

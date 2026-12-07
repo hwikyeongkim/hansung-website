@@ -95,10 +95,8 @@
     ],
     "certIso9001": "Quality Management System",
     "certIso14001": "Environmental Management System",
-    "certIatf16949": "Automotive Quality Management System",
     "certUl": "Safety Certification",
-    "certHeld": "Certified",
-    "certPast": "Past certification (former Tianjin/Qingdao plants)"
+    "certHeld": "Certified"
   },
   "contact": {
     "title": "Contact Us",
@@ -150,9 +148,8 @@
   },
   "overview": {
     "title": "Company Overview",
-    "subtitle": "Leading the global market with our worldwide network",
+    "subtitle": "Our Korea headquarters and our own plant in Vietnam",
     "headquarters": "Hansung Electronics Headquarters",
-    "globalNetwork": "Global Network",
     "companyName": "Company Name",
     "established": "Established",
     "capital": "Capital",
@@ -167,38 +164,6 @@
         "address": "28-15 Dongtanhanal-gil, Hwaseong-si, Gyeonggi-do, South Korea",
         "tel": "031-8015-3930",
         "fax": "031-8015-3928"
-      },
-      "tianjin": {
-        "name": "Tianjin Hansung Electronics Co., Ltd.",
-        "nameShort": "Tianjin Hansung Electronics",
-        "established": "December 1996",
-        "address": "No.14 Siwei Road, Development Zone Dongli Tianjin, China",
-        "tel": "86-22-5820-6684",
-        "fax": "86-22-5820-6680"
-      },
-      "qingdao": {
-        "name": "Qingdao Xinhansung Electronics Co., Ltd.",
-        "nameShort": "Qingdao Hansung Electronics",
-        "established": "March 2000",
-        "address": "Huaxian road, Danshan Industrial Park, Chengyang District, Qingdao City Shandong Province, China",
-        "tel": "86-532-8787-5242",
-        "fax": "86-532-8787-5224"
-      },
-      "slovakia": {
-        "name": "Slovakia Hansung Electronics",
-        "nameShort": "Slovakia Hansung Electronics",
-        "established": "April 2004",
-        "address": "Bezrucova, 16, 94066, Nove Zamky, Slovakia",
-        "tel": "421-35-640-6165",
-        "fax": "421-35-640-6167"
-      },
-      "mexico": {
-        "name": "Mexico Hansung Electronics",
-        "nameShort": "Mexico Hansung Electronics",
-        "established": "March 2007",
-        "address": "Calzada Paraiso Azteca No 11851-B Parque Industrial El Florido II C.P. 22244, Tijuana B.C.",
-        "tel": "52-664-978-6143",
-        "fax": "52-664-978-6141"
       },
       "vietnam": {
         "name": "Vietnam Hansung Electronics",
@@ -215,8 +180,6 @@
     "addressValue": "28-15 Dongtanhanal-gil, Hwaseong-si, Gyeonggi-do, South Korea",
     "phoneValue": "031-8015-3930",
     "faxValue": "031-8015-3928",
-    "networkTitle": "Global Network",
-    "networkSubtitle": "Operating global production bases in China, Europe, North America, and Southeast Asia, centered on our Korean headquarters.",
     "hqTitle": "Hansung Electronics Headquarters"
   },
   "history": {
@@ -229,24 +192,17 @@
       "2015_03": "Vietnam Hansung Electronics established",
       "2014_01": "FFC supply to Samsung Electronics Home Appliances Division",
       "2012_12": "10 Million Dollar Export Tower Award",
-      "2012_10": "Tianjin Hansung Electronics factory relocation",
       "2010_12": "ISO 9001, 14001 certification acquired (Hansung HQ)",
       "2010_11": "Hansung Electronics HQ relocated to Hwaseong-si, Gyeonggi-do",
       "2009_06": "FFC supply to Samsung Electronics VD Division",
-      "2008_12": "UL certification acquired (FFC - Qingdao Hansung)",
       "2008_10": "Hansung Electronics in-house research institute established",
       "2008_05": "Hansung Electronics Co., Ltd. incorporated",
       "2007_12": "5 Million Dollar Export Tower Award",
       "2007_03": "Samsung SDI S-Partner certification acquired",
       "2006_12": "Samsung Digital Imaging S-Partner certification acquired",
-      "2005_05": "ISO 9001, 14001 certification acquired (Qingdao Hansung)",
-      "2005_04": "ISO 9001, 14001 certification acquired (Tianjin Hansung)",
       "2005_03": "Samsung Electronics ECO-Partner certification acquired",
-      "2004_04": "Slovakia Hansung Electronics established",
-      "2000_03": "Qingdao Hansung Electronics established",
-      "1997_07": "UL certification acquired (HARNESS - Tianjin factory)",
-      "1997_05": "Wire harness supply to Tianjin Samsung Electronics",
-      "1996_12": "Tianjin Hansung Electronics established",
+      "1997_07": "UL certification acquired (wire harness)",
+      "1997_05": "Wire harness supply to Samsung Electronics begins",
       "1992_07": "Kukje Electronics established"
     },
     "description": "Since its founding in 1992, Hansung Electronics has grown into a specialized cable harness manufacturer through relentless challenge and innovation."
@@ -299,24 +255,12 @@
     "title": "Certifications",
     "subtitle": "Certification systems meeting global standards",
     "hqTitle": "Hansung Electronics Headquarters",
-    "tianjinTitle": "Tianjin Hansung Electronics",
-    "qingdaoTitle": "Qingdao Hansung Electronics",
     "vietnamTitle": "Hansung VINA Electronics (Vietnam plant, VSIP II-A, Ho Chi Minh City)",
     "hqCerts": [
       "ISO 9001",
       "ISO 14001",
       "1 Patent",
       "3 Utility Model Patents"
-    ],
-    "tianjinCerts": [
-      "ISO/TS 16949 / IATF 16949",
-      "ISO 14001",
-      "UL"
-    ],
-    "qingdaoCerts": [
-      "ISO/TS 16949 / IATF 16949",
-      "ISO 14001",
-      "UL"
     ],
     "vietnamCerts": [
       "ISO 9001",
@@ -327,21 +271,12 @@
     "hqCert2": "ISO 14001 (acquired 2010)",
     "hqCert3": "1 Patent",
     "hqCert4": "3 Utility Model Patents",
-    "hqCert5": "IATF 16949 (past certification, former Tianjin/Qingdao plants)",
     "hqCert6": "UL (wiring harnesses, UL File E200054 — Hansung VINA)",
-    "tianjinCert1": "ISO/TS 16949 / IATF 16949 (past certification, former Tianjin plant)",
-    "tianjinCert2": "ISO 14001",
-    "tianjinCert3": "UL",
-    "tianjinCert4": "ISO 9001",
-    "qingdaoCert1": "ISO/TS 16949 / IATF 16949 (past certification, former Qingdao plant)",
-    "qingdaoCert2": "ISO 14001",
-    "qingdaoCert3": "UL",
-    "qingdaoCert4": "ISO 9001",
     "vietnamCert1": "ISO 9001:2015",
     "vietnamCert2": "ISO 14001:2015",
     "vietnamCert3": "UL Recognized Component (Wiring Harnesses)",
-    "description": "Hansung Electronics has acquired international standard certifications at headquarters and overseas subsidiaries, securing global quality competitiveness.",
-    "summary": "Our Vietnam plant, Hansung VINA Electronics, is ISO 9001:2015 and ISO 14001:2015 certified, and our wiring harnesses are UL Recognized for the US and Canada (UL File E200054). The ISO/TS 16949 and IATF 16949 certificates listed above were held by our former Tianjin and Qingdao plants.",
+    "description": "Hansung Electronics holds international standard certifications at its headquarters and its Vietnam plant, securing global quality competitiveness.",
+    "summary": "Our Vietnam plant, Hansung VINA Electronics, is ISO 9001:2015 and ISO 14001:2015 certified, and our wiring harnesses are UL Recognized for the US and Canada (UL File E200054).",
     "vietnamCert1Detail": "Cert. No. 752302 · valid to 2029-01-13",
     "vietnamCert2Detail": "Cert. No. 747569 · valid to 2029-01-15",
     "vietnamCert3Detail": "UL File E200054 · ZPFW2 (US) / ZPFW8 (Canada)",
@@ -355,18 +290,14 @@
     "managementAdvisor": "Management Advisor",
     "financeAdvisor": "Finance Advisor",
     "hqDivision": "Hansung Electronics Headquarters",
-    "overseasDivision": "Overseas Plants",
+    "overseasDivision": "Overseas Plant",
     "adminHQ": "Administrative Headquarters",
     "qaHQ": "QA Headquarters",
     "salesHQ": "Sales Headquarters",
     "researchCenter": "Research Institute",
-    "tianjin": "Tianjin Hansung Electronics",
-    "qingdao": "Qingdao Hansung Electronics",
-    "slovakia": "Slovakia Hansung Electronics",
-    "mexico": "Mexico Hansung Electronics",
     "vietnam": "Vietnam Hansung Electronics",
     "structureTitle": "Organization Structure",
-    "structureDesc": "Hansung Electronics operates under a CEO-led structure with 4 headquarters divisions (Administration, QA, Sales, R&D) and 5 overseas factories (Tianjin, Qingdao, Slovakia, Mexico, Vietnam), ensuring global quality competitiveness through efficient organizational management."
+    "structureDesc": "Hansung Electronics operates under a CEO-led structure with 4 headquarters divisions (Administration, QA, Sales, R&D) and its own plant in Vietnam (Hansung VINA Electronics, Ho Chi Minh City), ensuring global quality competitiveness through efficient organizational management."
   },
   "companyProfile": {
     "title": "Company Profile",

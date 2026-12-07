@@ -95,10 +95,8 @@
     ],
     "certIso9001": "품질경영시스템",
     "certIso14001": "환경경영시스템",
-    "certIatf16949": "자동차 품질경영시스템",
     "certUl": "안전 인증",
-    "certHeld": "인증 보유",
-    "certPast": "과거 인증 (구 천진·청도 공장)"
+    "certHeld": "인증 보유"
   },
   "contact": {
     "title": "문의하기",
@@ -150,9 +148,8 @@
   },
   "overview": {
     "title": "회사개요",
-    "subtitle": "글로벌 네트워크로 세계 시장을 선도합니다",
+    "subtitle": "한국 본사와 베트남 자사 공장",
     "headquarters": "한성전자 본사",
-    "globalNetwork": "글로벌 네트워크",
     "companyName": "회사명",
     "established": "설립일",
     "capital": "자본금",
@@ -167,38 +164,6 @@
         "address": "경기도 화성시 동탄하나1길 28-15 (능동)",
         "tel": "031-8015-3930",
         "fax": "031-8015-3928"
-      },
-      "tianjin": {
-        "name": "천진한성전자유한공사",
-        "nameShort": "천진 한성전자",
-        "established": "1996년 12월",
-        "address": "No.14 Siwei Road, Development Zone Dongli Tianjin, China",
-        "tel": "86-22-5820-6684",
-        "fax": "86-22-5820-6680"
-      },
-      "qingdao": {
-        "name": "청도신한성전자유한공사",
-        "nameShort": "청도 한성전자",
-        "established": "2000년 03월",
-        "address": "Huaxian road, Danshan Industrial Park, Chengyang District, Qingdao City Shandong Province, China",
-        "tel": "86-532-8787-5242",
-        "fax": "86-532-8787-5224"
-      },
-      "slovakia": {
-        "name": "슬로박 한성전자",
-        "nameShort": "슬로박 한성전자",
-        "established": "2004년 04월",
-        "address": "Bezrucova, 16, 94066, Nove Zamky, Slovakia",
-        "tel": "421-35-640-6165",
-        "fax": "421-35-640-6167"
-      },
-      "mexico": {
-        "name": "멕시코 한성전자",
-        "nameShort": "멕시코 한성전자",
-        "established": "2007년 03월",
-        "address": "Calzada Paraiso Azteca No 11851-B Parque Industrial El Florido II C.P. 22244, Tijuana B.C.",
-        "tel": "52-664-978-6143",
-        "fax": "52-664-978-6141"
       },
       "vietnam": {
         "name": "베트남 한성전자",
@@ -215,8 +180,6 @@
     "addressValue": "경기도 화성시 동탄하나1길 28-15 (능동)",
     "phoneValue": "031-8015-3930",
     "faxValue": "031-8015-3928",
-    "networkTitle": "글로벌 네트워크",
-    "networkSubtitle": "한국 본사를 중심으로 중국, 유럽, 북미, 동남아에 글로벌 생산 거점을 운영하고 있습니다.",
     "hqTitle": "한성전자 본사"
   },
   "history": {
@@ -229,24 +192,17 @@
       "2015_03": "베트남 한성전자 설립",
       "2014_01": "삼성전자 생활가전(사) FFC 공급",
       "2012_12": "천만불 수출탑 수상",
-      "2012_10": "중국 천진한성전자 공장 이전 (천진 소재)",
       "2010_12": "ISO 9001, 14001 획득 (한성 본사)",
       "2010_11": "한성전자㈜ 본사 이전 (화성시 능동)",
       "2009_06": "삼성전자 VD(사) FFC 공급",
-      "2008_12": "UL 인증획득 (FFC-중국 청도한성)",
       "2008_10": "한성전자(주) 기업부설연구소 설립",
       "2008_05": "한성전자㈜ 법인변경 설립",
       "2007_12": "오백만불 수출탑 수상",
       "2007_03": "삼성 SDI S-Partner 획득",
       "2006_12": "삼성 디지털 이미징 S-Partner 획득",
-      "2005_05": "ISO 9001, 14001 획득 (중국 청도한성)",
-      "2005_04": "ISO 9001, 14001 획득 (중국 천진한성)",
       "2005_03": "삼성전자 ECO-Partner 획득",
-      "2004_04": "슬로박 한성전자 설립",
-      "2000_03": "중국 청도 한성전자 설립",
-      "1997_07": "UL 인증획득 (HARNESS-중국 천진공장)",
-      "1997_05": "Wire harness 천진 삼성전자 공급",
-      "1996_12": "중국 천진한성전자 설립",
+      "1997_07": "UL 인증 획득 (와이어 하네스)",
+      "1997_05": "삼성전자에 와이어 하네스 공급 시작",
       "1992_07": "국제전자 설립"
     },
     "description": "한성전자는 1992년 설립 이래, 끊임없는 도전과 혁신으로 케이블 하네스 전문 제조기업으로 성장하였습니다."
@@ -299,24 +255,12 @@
     "title": "인증현황",
     "subtitle": "글로벌 표준에 부합하는 인증 체계",
     "hqTitle": "한성전자 본사",
-    "tianjinTitle": "천진한성전자",
-    "qingdaoTitle": "청도한성전자",
     "vietnamTitle": "HANSUNG VINA ELECTRONICS (베트남 공장, 호치민 VSIP II-A)",
     "hqCerts": [
       "ISO 9001",
       "ISO 14001",
       "특허 1건",
       "실용신안 3건"
-    ],
-    "tianjinCerts": [
-      "ISO/TS 16949 / IATF 16949",
-      "ISO 14001",
-      "UL"
-    ],
-    "qingdaoCerts": [
-      "ISO/TS 16949 / IATF 16949",
-      "ISO 14001",
-      "UL"
     ],
     "vietnamCerts": [
       "ISO 9001",
@@ -327,21 +271,12 @@
     "hqCert2": "ISO 14001 (2010년 취득)",
     "hqCert3": "특허 1건",
     "hqCert4": "실용신안 3건",
-    "hqCert5": "IATF 16949 (과거 천진·청도 공장 인증)",
     "hqCert6": "UL (와이어 하네스, UL File E200054 · HANSUNG VINA)",
-    "tianjinCert1": "ISO/TS 16949 / IATF 16949 (과거 천진 공장 인증)",
-    "tianjinCert2": "ISO 14001",
-    "tianjinCert3": "UL",
-    "tianjinCert4": "ISO 9001",
-    "qingdaoCert1": "ISO/TS 16949 / IATF 16949 (과거 청도 공장 인증)",
-    "qingdaoCert2": "ISO 14001",
-    "qingdaoCert3": "UL",
-    "qingdaoCert4": "ISO 9001",
     "vietnamCert1": "ISO 9001:2015",
     "vietnamCert2": "ISO 14001:2015",
     "vietnamCert3": "UL 인증 부품 (와이어 하네스)",
-    "description": "한성전자는 본사 및 해외법인에서 국제 표준 인증을 취득하여 글로벌 품질 경쟁력을 확보하고 있습니다.",
-    "summary": "베트남 공장(HANSUNG VINA)은 ISO 9001:2015·ISO 14001:2015 인증을 보유하고, 와이어 하네스는 미국·캐나다 UL 인증 부품입니다(UL File E200054). 위의 ISO/TS 16949·IATF 16949는 과거 천진·청도 공장에서 취득한 인증입니다.",
+    "description": "한성전자는 본사와 베트남 공장에서 국제 표준 인증을 취득하여 글로벌 품질 경쟁력을 확보하고 있습니다.",
+    "summary": "베트남 공장(HANSUNG VINA)은 ISO 9001:2015·ISO 14001:2015 인증을 보유하고, 와이어 하네스는 미국·캐나다 UL 인증 부품입니다(UL File E200054).",
     "vietnamCert1Detail": "인증번호 752302 · 유효기간 2029-01-13",
     "vietnamCert2Detail": "인증번호 747569 · 유효기간 2029-01-15",
     "vietnamCert3Detail": "UL File E200054 · ZPFW2(미국) / ZPFW8(캐나다)",
@@ -360,13 +295,9 @@
     "qaHQ": "QA본부",
     "salesHQ": "영업본부",
     "researchCenter": "연구소",
-    "tianjin": "천진한성전자",
-    "qingdao": "청도한성전자",
-    "slovakia": "슬로박한성전자",
-    "mexico": "멕시코한성전자",
     "vietnam": "베트남한성전자",
     "structureTitle": "조직 구성",
-    "structureDesc": "한성전자는 대표이사를 중심으로 관리본부, QA본부, 영업본부, 연구소 등 4개 본부 체제와 천진, 청도, 슬로박, 멕시코, 베트남 등 5개 해외공장을 운영하고 있습니다. 효율적인 조직 운영을 통해 글로벌 품질 경쟁력을 확보하고 있습니다."
+    "structureDesc": "한성전자는 대표이사를 중심으로 관리본부, QA본부, 영업본부, 연구소 등 4개 본부 체제와 베트남 자사 공장(HANSUNG VINA, 호치민)을 운영하고 있습니다. 효율적인 조직 운영을 통해 글로벌 품질 경쟁력을 확보하고 있습니다."
   },
   "companyProfile": {
     "title": "회사소개서",

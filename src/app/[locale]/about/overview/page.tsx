@@ -3,23 +3,19 @@
 import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import { MapPin, Phone, Globe, Calendar } from 'lucide-react';
+import { MapPin, Phone, Calendar } from 'lucide-react';
 import PageHeader from '@/components/ui/PageHeader';
 import CTASection from '@/components/sections/CTASection';
 
 const buildingImages: Record<string, string> = {
   hq: '/images/buildings/hq.jpg',
-  tianjin: '/images/buildings/tianjin.jpg',
-  qingdao: '/images/buildings/qingdao.jpg',
-  slovakia: '/images/buildings/slovakia.jpg',
-  mexico: '/images/buildings/mexico.jpg',
   vietnam: '/images/buildings/vietnam.jpg',
 };
 
 export default function OverviewPage() {
   const t = useTranslations('overview');
 
-  const locationKeys = ['hq', 'tianjin', 'qingdao', 'slovakia', 'mexico', 'vietnam'] as const;
+  const locationKeys = ['hq', 'vietnam'] as const;
 
   return (
     <>
@@ -80,38 +76,10 @@ export default function OverviewPage() {
         </div>
       </section>
 
-      {/* Global Network Map */}
-      <section className="py-16 bg-navy-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            className="text-center mb-12"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <span className="text-sm font-semibold text-accent uppercase tracking-widest">Global Presence</span>
-            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-white">{t('globalNetwork')}</h2>
-          </motion.div>
-          <motion.div
-            className="rounded-2xl overflow-hidden shadow-2xl"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-          >
-            <img
-              src="/images/about/global-network.jpg"
-              alt="Global Network Map"
-              className="w-full h-auto"
-            />
-          </motion.div>
-        </div>
-      </section>
-
       {/* Overseas Locations */}
       <section className="py-24 lg:py-32 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 gap-8 max-w-md mx-auto">
             {locationKeys.filter(k => k !== 'hq').map((key, index) => (
               <motion.div
                 key={key}
