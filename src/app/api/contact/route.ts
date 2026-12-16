@@ -36,8 +36,8 @@ export async function POST(request: Request) {
 
       const { error: sendError } = await resend.emails.send({
         from: 'Hansung Website <noreply@hihansung.com>',
-        to: 'asd123a3@hihansung.com',
-        cc: ['hkkim@hansungelectronics.com'],
+        to: 'hkkim@hansungelectronics.com',
+        // 본사 공유는 R6 루틴이 요약해서 메일로 전달 (2026-12-16)
         // 답장이 바로 문의자에게 가도록 (형식이 올바른 주소일 때만)
         ...(EMAIL_PATTERN.test(visitorEmail) ? { replyTo: visitorEmail } : {}),
         subject: `[웹사이트 문의] ${type === 'quote' ? '견적 요청' : type === 'partnership' ? '제휴 제안' : '일반 문의'} - ${subjectName}`,
