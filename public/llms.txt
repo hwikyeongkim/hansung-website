@@ -1,0 +1,28 @@
+# Hansung Electronics (한성전자 / 韓成電子)
+
+> Korean wire harness and FFC manufacturer, founded in 1992, supplying Samsung Electronics since 1997 as a Tier-1 supplier to its Visual Display business. Production at its own plant, HANSUNG VINA ELECTRONICS, in VSIP II-A, Ho Chi Minh City, Vietnam (ISO 9001:2015, ISO 14001:2015, UL File E200054). Headquarters in Hwaseong, Gyeonggi-do, Korea.
+
+## Key facts
+- Founded: July 1992 (as Kukje Electronics); incorporated as Hansung Electronics Co., Ltd. in 2008
+- Samsung Electronics supplier since 1997; Tier-1 supplier to Samsung Visual Display (TV and monitor harnesses and FFC); FFC to Samsung Digital Appliances since 2014
+- Shipped to Samsung plants in 8 countries: Mexico, Brazil, Slovakia, Hungary, India, Vietnam, Egypt, South Africa
+- Production: Vietnam (non-China source), since March 2015; 10,000 m² of land reserved for expansion
+- Products: FFC (flexible flat cable), lead wire harnesses, multi-branch cable harnesses, built to customer drawings from prototype to volume production
+- Quality: 100% electrical continuity test before shipment; in-house reliability lab (humidity, thermal shock, salt spray, withstand voltage, insulation); X-ray and XRF analyzers
+- Certifications: ISO 9001:2015 (No. 752302), ISO 14001:2015 (No. 747569), UL Recognized wiring harnesses for US and Canada (UL File E200054)
+- Markets: TVs and monitors, home appliances, battery packs, motion devices; expanding into robotics, energy storage / EV charging and industrial automation
+- Sales contact: Hwikyeong (HK) Kim, Director of Global Business, hkkim@hansungelectronics.com, +82 31 8015 3930 (English, Korean)
+
+## Pages
+- [Home](https://www.hihansung.com/en): overview
+- [Cable Harness](https://www.hihansung.com/en/business/cable-harness): harness and FFC manufacturing
+- [Products](https://www.hihansung.com/en/products): product types
+- [Quality](https://www.hihansung.com/en/quality): inspection and quality system
+- [Certifications](https://www.hihansung.com/en/about/certifications): ISO and UL details
+- [History](https://www.hihansung.com/en/about/history): company timeline and Samsung milestones
+- [Company Profile PDF](https://www.hihansung.com/files/Hansung_Company_Profile_EN.pdf)
+- [Contact / Request a quote](https://www.hihansung.com/en/contact)
+
+## Other languages
+- Korean: https://www.hihansung.com/ko
+- Japanese: https://www.hihansung.com/ja
