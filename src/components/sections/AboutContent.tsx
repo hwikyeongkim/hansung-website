@@ -58,7 +58,7 @@ export default function AboutContent() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
               { label: '설립', value: `${COMPANY.founded}년`, icon: '🏢' },
-              { label: '자본금', value: COMPANY.capital.ko, icon: '💰' },
+              { label: '삼성전자 공급', value: '1997년~', icon: '🤝' },
               { label: '주요 고객', value: '삼성전자', icon: '🤝' },
               { label: '소재지', value: '경기도 화성시', icon: '📍' },
             ].map((item, i) => (
@@ -135,8 +135,14 @@ export default function AboutContent() {
             <MapPin className="w-5 h-5 text-accent" />
             <span className="text-lg">{COMPANY.address.ko}</span>
           </div>
-          <div className="rounded-2xl overflow-hidden shadow-lg h-[400px] bg-gray-200 flex items-center justify-center">
-            <p className="text-gray-500">Google Maps embed will be placed here</p>
+          <div className="rounded-2xl overflow-hidden shadow-lg h-[400px] bg-gray-200">
+            <iframe
+              title="Hansung Electronics headquarters map"
+              src="https://www.google.com/maps?q=%EA%B2%BD%EA%B8%B0%EB%8F%84+%ED%99%94%EC%84%B1%EC%8B%9C+%EB%8F%99%ED%83%84%ED%95%98%EB%82%981%EA%B8%B8+28-15&output=embed"
+              className="w-full h-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </div>
         </div>
       </section>
