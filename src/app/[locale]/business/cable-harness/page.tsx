@@ -56,13 +56,13 @@ export default function CableHarnessPage() {
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
             >
-              {/* Product image placeholder */}
-              <div className="aspect-square rounded-2xl bg-gradient-to-br from-navy-700 to-navy-900 flex items-center justify-center shadow-xl">
-                <div className="text-center p-8">
-                  <Cable className="w-16 h-16 text-white/40 mx-auto mb-4" />
-                  <p className="text-white/60 text-sm">케이블 하네스 제품 사진</p>
-                  <p className="text-white/40 text-xs mt-1">Product photo placeholder</p>
-                </div>
+              <div className="aspect-square rounded-2xl overflow-hidden shadow-xl bg-navy-900">
+                <img
+                  src="/images/products/harness-overview.jpg"
+                  alt="Wire harnesses and FFC made by Hansung Electronics at its HANSUNG VINA plant in Ho Chi Minh City, Vietnam"
+                  className="w-full h-full object-cover"
+                  loading="lazy"
+                />
               </div>
             </motion.div>
           </div>
